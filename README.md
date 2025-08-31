@@ -46,14 +46,4 @@ This has since been **fixed** by applying `fftshift(fft(signal))` to properly ce
 - Accurate extraction of Delta, Theta, Alpha, Beta, and Gamma waveforms.  
 - GUI provides an easy interface for non-experts to explore EEG data.  
 
----
 
-## 📖 References
-For details, see the full [DSP Project Report](./DSP_Project_Report.pdf).
-
----
-
-## 🔮 Future Work
-- Improve filtering techniques (adaptive filtering, wavelet methods).  
-- Expand dataset for greater generalizability.  
-- Integrate with machine learning models for automated brain state classification.  
